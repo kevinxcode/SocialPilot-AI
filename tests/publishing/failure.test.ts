@@ -1,0 +1,25 @@
+import { failureReason } from '@/services/publishing/failure';
+
+test.each([
+  ['Not found after several checks. Check your Instagram profile before posting again.', 'uncertain'],
+  ['Facebook Group not found or disabled in Social Accounts. It may already be posted — check before posting again.', 'uncertain'],
+  ['Could not confirm the post after 3 attempts — check the profile manually before reposting', 'uncertain'],
+  ['Threads login required', 'login'],
+  ['Not logged in to Instagram in this Chrome profile. Log in at instagram.com, then try again.', 'login'],
+  ['Logged-in Threads account is not @a (no "Edit profile" on its profile).', 'account'],
+  ['Composer is not posting as the Page "X"', 'account'],
+  ['Not a member of this group, or posting is turned off for you. Join the group first.', 'group'],
+  ['Media did not attach (no preview appeared)', 'media'],
+  ['Could not find the media upload input', 'media'],
+  ['Original post could not be verified; reply skipped', 'reply'],
+  ['Reply composer did not open', 'reply'],
+  ['Skipped: more than 2 h late (Chrome was closed)', 'late'],
+  ['Post button not found or disabled', 'page'],
+  ['Could not find the "create post" button (UI changed or not logged in)', 'page'],
+  ['Text could not be entered exactly into the composer (expected "a")', 'text'],
+  ['Page load timed out', 'load'],
+  ["MolmoWeb: Either the '<all_urls>' or 'activeTab' permission is required.", 'molmo'],
+  ['MolmoWeb: Failed to fetch', 'molmo'],
+  ['Sesuatu yang baru', 'other'],
+  [undefined, 'other'],
+])('%s → %s', (error, key) => expect(failureReason({ error }).key).toBe(key));

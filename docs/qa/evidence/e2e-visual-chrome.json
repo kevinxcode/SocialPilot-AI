@@ -1,0 +1,84 @@
+{
+ "group": "visual",
+ "at": "2026-12-25T03:37:11.033Z",
+ "browser": "Google Chrome 159.0.8154.113",
+ "results": [
+  {
+   "id": "TEST-15-1920x1080",
+   "name": "31 halaman tanpa luapan",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 8823
+  },
+  {
+   "id": "TEST-15-1600x900",
+   "name": "31 halaman tanpa luapan",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 6114
+  },
+  {
+   "id": "TEST-15-1366x768",
+   "name": "31 halaman tanpa luapan",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 6128
+  },
+  {
+   "id": "TEST-15-1280x720",
+   "name": "31 halaman tanpa luapan",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 6071
+  },
+  {
+   "id": "TEST-15-1024x768",
+   "name": "31 halaman tanpa luapan",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 6085
+  },
+  {
+   "id": "TEST-15-768x1024",
+   "name": "31 halaman tanpa luapan",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 6044
+  },
+  {
+   "id": "TEST-15-390x844",
+   "name": "31 halaman tanpa luapan",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 7732
+  },
+  {
+   "id": "TEST-15-BACA-light",
+   "name": "Kontras dan ukuran huruf, tema light",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 6224
+  },
+  {
+   "id": "TEST-15-BACA-dark",
+   "name": "Kontras dan ukuran huruf, tema dark",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 8485
+  },
+  {
+   "id": "TEST-15-ZOOM",
+   "name": "Zoom 80–125% pada 1366×768",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 23737
+  },
+  {
+   "id": "CONSOLE",
+   "name": "Tidak ada kesalahan di console",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 0
+  }
+ ]
+}

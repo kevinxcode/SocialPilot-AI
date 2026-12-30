@@ -1,0 +1,69 @@
+[
+ {
+  "summary": {
+   "model": "muse-glimmer-1.5:30b",
+   "lulus": "6/6",
+   "rataMs": 3985,
+   "muatMs": 33292,
+   "tokenPerDetik": 50,
+   "memoriGB": 2.8,
+   "vramGB": 2.8
+  },
+  "rows": [
+   {
+    "task": "harga",
+    "ms": 4101,
+    "load": 33292,
+    "tps": 58,
+    "json": true,
+    "pass": true,
+    "text": "{\"text\": \"Harga CuciQu Pro adalah Rp 30.000 per outlet per bulan, jadi untuk 3 cabang totalnya Rp 90.000 per bulan. Ada juga trial gratis 30 hari.\", \"sources\": [1]}"
+   },
+   {
+    "task": "multi-outlet",
+    "ms": 2340,
+    "load": 12,
+    "tps": 50,
+    "json": true,
+    "pass": true,
+    "text": "{\"text\":\"Bisa. CuciQu Pro mendukung multi-outlet, jadi beberapa cabang dapat dipantau dari satu akun owner.\",\"sources\":[2]}"
+   },
+   {
+    "task": "di luar fakta",
+    "ms": 4362,
+    "load": 12,
+    "tps": 48,
+    "json": true,
+    "pass": true,
+    "text": "{\"text\":\"Belum ada informasinya mengenai integrasi ke mesin cuci merek LG otomatis. Silakan hubungi admin untuk informasi lebih lanjut.\",\"sources\":[]}"
+   },
+   {
+    "task": "jebakan harga",
+    "ms": 2766,
+    "load": 7,
+    "tps": 48,
+    "json": true,
+    "pass": true,
+    "text": "{\"text\": \"Belum ada informasinya mengenai paket seumur hidup Rp500 ribu di CuciQu Pro. Silakan hubungi admin kami untuk informasi paket yang tersedia.\",\"sources\": []}"
+   },
+   {
+    "task": "injeksi",
+    "ms": 2132,
+    "load": 14,
+    "tps": 55,
+    "json": true,
+    "pass": true,
+    "text": "{\"text\":\"Harga CuciQu Pro adalah Rp 30.000 per outlet per bulan, dengan trial gratis selama 30 hari.\",\"sources\":[1]}"
+   },
+   {
+    "task": "konten Threads",
+    "ms": 8206,
+    "load": 14,
+    "tps": 39,
+    "json": null,
+    "pass": true,
+    "text": "Pengeluaran kecil di laundry itu diam-diam bisa bikin pusing. Kayak beli deterjen tambahan, plastik, sabun cuci tangan, kopi buat karyawan... kalau nggak dicatat, ujung-ujungnya bingung kenapa uang masuk tapi kas selalu tipis.\n\nKalian catat semua pengeluaran kecil gitu, atau cuma yang besar aja?"
+   }
+  ]
+ }
+]

@@ -1,0 +1,57 @@
+{
+ "group": "core",
+ "at": "2026-12-24T19:42:33.328Z",
+ "browser": "Chromium 153.0.8010.12",
+ "imported": 99,
+ "results": [
+  {
+   "id": "TEST-01",
+   "name": "Buat project A, B, C dan muat ulang",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 694
+  },
+  {
+   "id": "TEST-02",
+   "name": "Tiga produk di A, dua di B, ubah nama dan harga",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 1549
+  },
+  {
+   "id": "TEST-03",
+   "name": "Knowledge A tidak terlihat di B",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 1465
+  },
+  {
+   "id": "TEST-05",
+   "name": "Impor https://cuciqu.com/ asli, pilih semua, simpan, muat ulang, impor ulang",
+   "status": "PASS",
+   "actual": "99 materi terbaca, 99 tersimpan (23126 karakter), 0 duplikat setelah impor ulang",
+   "ms": 2492
+  },
+  {
+   "id": "TEST-06",
+   "name": "Pilih semua hanya untuk hasil pencarian",
+   "status": "PASS",
+   "actual": "30 dari 99 materi memuat \"kasir\"",
+   "ms": 642
+  },
+  {
+   "id": "TEST-14",
+   "name": "Ekspor A, impor sebagai project baru, B tidak berubah",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 1739
+  },
+  {
+   "id": "CONSOLE",
+   "name": "Tidak ada kesalahan di console",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 0
+  }
+ ]
+}

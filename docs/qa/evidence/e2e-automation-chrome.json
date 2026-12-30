@@ -1,0 +1,84 @@
+{
+ "group": "automation",
+ "at": "2026-12-24T19:42:52.098Z",
+ "browser": "Google Chrome 159.0.8154.113",
+ "results": [
+  {
+   "id": "MIGRASI",
+   "name": "Data build lama tetap utuh setelah pembaruan",
+   "status": "BLOCKED",
+   "actual": "BLOCKED: hanya diuji di Chromium",
+   "ms": 0
+  },
+  {
+   "id": "TEST-07a",
+   "name": "Target 1–144 tersimpan dan bertahan setelah muat ulang",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 3064
+  },
+  {
+   "id": "TEST-07b",
+   "name": "Isian salah ditolak, nilai lama tetap",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 931
+  },
+  {
+   "id": "TEST-07c",
+   "name": "09:00–19:00, jeda 10, target 20, jeda Facebook 3 menit",
+   "status": "PASS",
+   "actual": "40 slot. Target 20 dari maksimal 144 per platform. Kapasitas jadwal 60 per hari dengan jeda 10 menit dan jeda Facebook 3 menit.",
+   "ms": 266
+  },
+  {
+   "id": "TEST-12a",
+   "name": "Akun bersama diperingatkan sebelum automation dijalankan",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 2699
+  },
+  {
+   "id": "TEST-12b",
+   "name": "Slot dibuat per project dan tidak berubah saat project diganti",
+   "status": "PASS",
+   "actual": "8 slot project awal, 6 slot Project Dua",
+   "ms": 1638
+  },
+  {
+   "id": "TEST-12c",
+   "name": "Jeda satu project tidak menyentuh project lain; berhenti darurat bertahan",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 3056
+  },
+  {
+   "id": "TEST-13a",
+   "name": "Service worker dihentikan paksa: antrean tetap, tidak berganda",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 3577
+  },
+  {
+   "id": "TEST-13b",
+   "name": "Project diarsipkan: slotnya tidak dijalankan",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 1601
+  },
+  {
+   "id": "CONSOLE",
+   "name": "Tidak ada kesalahan di console",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 0
+  },
+  {
+   "id": "TANPA-PUBLIKASI",
+   "name": "Tidak ada postingan yang terbit selama uji",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 2
+  }
+ ]
+}

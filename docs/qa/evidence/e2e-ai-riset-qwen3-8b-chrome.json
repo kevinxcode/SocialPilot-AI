@@ -1,0 +1,31 @@
+{
+ "group": "ai-riset-qwen3-8b",
+ "at": "2026-12-24T19:35:26.511Z",
+ "browser": "159.0.8154.113",
+ "model": "qwen3:8b",
+ "results": [
+  {
+   "id": "TEST-09",
+   "name": "Riset dari website asli: sumber, tanggal, alasan, skor",
+   "status": "PASS",
+   "actual": [
+    "74 Bagaimana cara mengatur jadwal karyawan di laundry yang banyak cabang?",
+    "72 Bagaimana cara mencetak e-receipt ke pelanggan?",
+    "71 Bagaimana cara mengaktifkan program loyalitas di CuciQu Pro?",
+    "71 Bagaimana cara mengatur harga untuk laundry kiloan, satuan, dan dry cleaning?",
+    "70 Apakah bisa membuat laporan keuangan per cabang secara otomatis?",
+    "68 Apakah bisa mengelola laundry B2B untuk klien hotel dan perusahaan?",
+    "62 Apakah bisa mencetak struk transaksi dengan printer thermal?",
+    "56 Apakah bisa mencoba CuciQu Pro gratis selama 30 hari?"
+   ],
+   "ms": 70762
+  },
+  {
+   "id": "CONSOLE",
+   "name": "Tidak ada kesalahan di console",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 0
+  }
+ ]
+}

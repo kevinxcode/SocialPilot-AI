@@ -1,0 +1,100 @@
+{
+ "group": "whatsapp-simulasi",
+ "at": "2026-12-24T19:44:33.085Z",
+ "browser": "Google Chrome 159.0.8154.113",
+ "model": "AI tiruan (simulasi)",
+ "whatsapp": "tiruan lokal",
+ "results": [
+  {
+   "id": "TEST-04",
+   "name": "Harga tidak tercampur antarproject ",
+   "status": "PASS",
+   "actual": "{\"Usaha A\":\"Produk: Kasir A Deskripsi: Kasir A: aplikasi kasir untuk mencatat cucian. Fitur: Multi-outlet, laporan harian Harga: Rp100.000 per bulan\",\"Usaha B\":\"Produk: Kasir B Deskripsi: Kasir B: aplikasi kasir untuk mencatat cucian. Fitur: Cetak struk Harga: Rp250.000 per bulan\"}",
+   "ms": 4661
+  },
+  {
+   "id": "TEST-10",
+   "name": "Copilot: draf diedit, dimasukkan, tidak terkirim",
+   "status": "PASS",
+   "actual": "Produk: Kasir A Deskripsi: Kasir A: aplikasi kasir untuk mencatat cucian. Fitur: Multi-outlet, laporan harian Harga: Rp100.000 per bulan",
+   "ms": 2423
+  },
+  {
+   "id": "TEST-11a",
+   "name": "Autopilot: pesan lama diabaikan, pesan baru dibalas sekali",
+   "status": "PASS",
+   "actual": "Produk: Kasir A Deskripsi: Kasir A: aplikasi kasir untuk mencatat cucian. Fitur: Multi-outlet, laporan harian Harga: Rp100.000 per bulan — Asisten AI · Ketik ADMIN untuk bantuan atau STOP untuk berhenti.",
+   "ms": 26947
+  },
+  {
+   "id": "TEST-11b",
+   "name": "Autopilot tetap memakai project asal saat project di dasbor diganti",
+   "status": "PASS",
+   "actual": "Produk: Kasir A Deskripsi: Kasir A: aplikasi kasir untuk mencatat cucian. Fitur: Multi-outlet, laporan harian Harga: Rp100.000 per bulan — Asisten AI · Ketik ADMIN untuk bantuan atau STOP untuk berhenti.",
+   "ms": 6845
+  },
+  {
+   "id": "TEST-11c",
+   "name": "Draf manual tidak ditimpa",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 15016
+  },
+  {
+   "id": "TEST-11d",
+   "name": "Kontak diganti saat AI berpikir: tidak ada kiriman",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 17045
+  },
+  {
+   "id": "TEST-11e",
+   "name": "Berhenti darurat saat model memproses",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 20256
+  },
+  {
+   "id": "TEST-11f",
+   "name": "Pesan ADMIN menghentikan sesi",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 11854
+  },
+  {
+   "id": "TEST-11g",
+   "name": "Pesan STOP menghentikan sesi",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 12191
+  },
+  {
+   "id": "TEST-13c",
+   "name": "Batas permintaan (429): pesan jelas, tidak ada draf atau kiriman",
+   "status": "PASS",
+   "actual": "Penyedia AI gagal saat menyusun jawaban: All AI providers failed — ollama/uji:1b: Ollama HTTP 429: rate limit; nvidia: provider disabled; openrouter: provider disabled",
+   "ms": 3705
+  },
+  {
+   "id": "TEST-13d",
+   "name": "Model tidak tersedia: pesan jelas, tidak ada draf atau kiriman",
+   "status": "PASS",
+   "actual": "Penyedia AI gagal saat menyusun jawaban: All AI providers failed — ollama/uji:1b: Ollama model not installed: run \"ollama pull uji:1b\"; nvidia: provider disabled; openrouter: provider disabled",
+   "ms": 3711
+  },
+  {
+   "id": "TEST-13e",
+   "name": "Ollama mati: pesan jelas, tidak ada draf",
+   "status": "PASS",
+   "actual": "Penyedia AI gagal saat menyusun jawaban: All AI providers failed — ollama/uji:1b: Ollama not running at http://localhost:49362 — start it with \"ollama serve\"; nvidia: provider disabled; openrouter: provider disabled",
+   "ms": 3179
+  },
+  {
+   "id": "CONSOLE",
+   "name": "Tidak ada kesalahan di console",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 0
+  }
+ ]
+}

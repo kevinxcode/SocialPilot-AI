@@ -1,0 +1,50 @@
+{
+ "group": "ai-konten-qwen3-8b",
+ "at": "2026-12-24T19:46:13.112Z",
+ "browser": "153.0.8010.12",
+ "model": "qwen3:8b",
+ "results": [
+  {
+   "id": "TEST-08-problem",
+   "name": "Konten Threads: Kas laundry terasa kurang padahal outlet ramai",
+   "status": "PASS",
+   "actual": "3 tulisan, heap 15 MB, 33 detik",
+   "ms": 32976
+  },
+  {
+   "id": "TEST-08-education",
+   "name": "Konten Facebook Page: Menghadapi pelanggan yang mengaku bajunya hilang",
+   "status": "PASS",
+   "actual": "3 tulisan, heap 13 MB, 49 detik",
+   "ms": 49281
+  },
+  {
+   "id": "TEST-08-soft",
+   "name": "Konten Threads: Memantau dua cabang tanpa bolak-balik",
+   "status": "PASS",
+   "actual": "3 tulisan, heap 13 MB, 25 detik",
+   "ms": 24686
+  },
+  {
+   "id": "TEST-08-promo",
+   "name": "Konten Facebook Page: Harga dan masa uji coba CuciQu Pro",
+   "status": "PASS",
+   "actual": "3 tulisan, heap 22 MB, 28 detik",
+   "ms": 27690
+  },
+  {
+   "id": "TEST-08-JUMLAH",
+   "name": "Minimal 10 tulisan, semuanya berbeda",
+   "status": "PASS",
+   "actual": "12 tulisan",
+   "ms": 0
+  },
+  {
+   "id": "CONSOLE",
+   "name": "Tidak ada kesalahan di console",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 0
+  }
+ ]
+}

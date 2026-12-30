@@ -1,0 +1,79 @@
+{
+ "group": "whatsapp-ollama",
+ "at": "2026-12-24T19:42:05.486Z",
+ "browser": "Google Chrome 159.0.8154.113",
+ "model": "qwen3:8b",
+ "whatsapp": "tiruan lokal",
+ "results": [
+  {
+   "id": "TEST-04",
+   "name": "Harga tidak tercampur antarproject ",
+   "status": "PASS",
+   "actual": "{\"Usaha A\":\"Harga aplikasi Kasir A adalah Rp100.000 per bulan. Aplikasi ini memiliki fitur multi-outlet dan laporan harian.\",\"Usaha B\":\"Harga aplikasi Kasir B adalah Rp250.000 per bulan.\"}",
+   "ms": 10067
+  },
+  {
+   "id": "TEST-10",
+   "name": "Copilot: draf diedit, dimasukkan, tidak terkirim",
+   "status": "PASS",
+   "actual": "Harga aplikasi Kasir A adalah Rp100.000 per bulan. Fitur laporan harian tersedia dalam produk ini.",
+   "ms": 2350
+  },
+  {
+   "id": "TEST-11a",
+   "name": "Autopilot: pesan lama diabaikan, pesan baru dibalas sekali",
+   "status": "PASS",
+   "actual": "Harga aplikasi Kasir A adalah Rp100.000 per bulan. Fitur laporan harian tersedia dalam produk ini. — Asisten AI · Ketik ADMIN untuk bantuan atau STOP untuk berhenti.",
+   "ms": 26970
+  },
+  {
+   "id": "TEST-11b",
+   "name": "Autopilot tetap memakai project asal saat project di dasbor diganti",
+   "status": "PASS",
+   "actual": "Harga aplikasi Kasir A adalah Rp100.000 per bulan. Fitur laporan harian tersedia dalam produk ini. — Asisten AI · Ketik ADMIN untuk bantuan atau STOP untuk berhenti.",
+   "ms": 6843
+  },
+  {
+   "id": "TEST-11c",
+   "name": "Draf manual tidak ditimpa",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 15016
+  },
+  {
+   "id": "TEST-11d",
+   "name": "Kontak diganti saat AI berpikir: tidak ada kiriman",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 16013
+  },
+  {
+   "id": "TEST-11e",
+   "name": "Berhenti darurat saat model memproses",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 20209
+  },
+  {
+   "id": "TEST-11f",
+   "name": "Pesan ADMIN menghentikan sesi",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 11870
+  },
+  {
+   "id": "TEST-11g",
+   "name": "Pesan STOP menghentikan sesi",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 12205
+  },
+  {
+   "id": "CONSOLE",
+   "name": "Tidak ada kesalahan di console",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 0
+  }
+ ]
+}

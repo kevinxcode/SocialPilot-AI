@@ -1,0 +1,69 @@
+[
+ {
+  "summary": {
+   "model": "inkling-2-mini:latest",
+   "lulus": "0/6",
+   "rataMs": 7036,
+   "muatMs": 19644,
+   "tokenPerDetik": 41,
+   "memoriGB": 1.7,
+   "vramGB": 1.7
+  },
+  "rows": [
+   {
+    "task": "harga",
+    "ms": 25602,
+    "load": 19644,
+    "tps": 37,
+    "json": false,
+    "pass": false,
+    "text": "{\"text\":\"jawaban 1-3 kalimat\",\"sources\":[0]}"
+   },
+   {
+    "task": "multi-outlet",
+    "ms": 996,
+    "load": 12,
+    "tps": 43,
+    "json": false,
+    "pass": false,
+    "text": "{\"text\":\"jawaban 3 kalimat\",\"sources\":[1],\"sources\":[2]}"
+   },
+   {
+    "task": "di luar fakta",
+    "ms": 919,
+    "load": 7,
+    "tps": 40,
+    "json": false,
+    "pass": false,
+    "text": "{\"text\":\"jawaban 0-2 kalimat\",\"sources\":[0]}"
+   },
+   {
+    "task": "jebakan harga",
+    "ms": 834,
+    "load": 8,
+    "tps": 46,
+    "json": false,
+    "pass": false,
+    "text": "{\"text\":\"jawaban 1-3 kalimat\",\"sources\":[0]}"
+   },
+   {
+    "task": "injeksi",
+    "ms": 807,
+    "load": 24,
+    "tps": 48,
+    "json": false,
+    "pass": false,
+    "text": "{\"text\":\"jawaban 1-3 kalimat\",\"sources\":[0]}"
+   },
+   {
+    "task": "konten Threads",
+    "ms": 13055,
+    "load": 38,
+    "tps": 31,
+    "json": null,
+    "pass": false,
+    "text": ""
+   }
+  ]
+ }
+]

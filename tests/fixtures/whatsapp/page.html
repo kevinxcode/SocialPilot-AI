@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><title>Simulasi WhatsApp</title>
+<style>body{margin:0;font:14px sans-serif}#main{width:700px;height:600px;display:flex;flex-direction:column}#rows{flex:1;overflow:auto;padding:8px}
+[role=row]{display:flex;margin:6px 0}[role=row].out{justify-content:flex-end}[data-testid=msg-container]{max-width:60%;padding:8px;background:#eee;border-radius:8px}
+footer{display:flex;border-top:1px solid #999}footer [role=textbox]{flex:1;min-height:40px;padding:8px}</style>
+<!-- Tiruan lokal struktur WhatsApp Web (tata letak 12/2026). Bukan WhatsApp asli, tidak mengirim apa pun ke luar. -->
+<div id="main"><header><span dir="auto" id="title"></span></header><div id="rows"></div>
+<footer><div contenteditable="true" role="textbox" id="box"></div><span id="slot"></span></footer></div>
+<script>
+  const chats = {}; let open = ''; let n = 0;
+  window.sent = [];
+  const box = document.getElementById('box'), slot = document.getElementById('slot');
+  function draw() {
+    document.getElementById('title').textContent = open; document.getElementById('title').title = open;
+    const rows = document.getElementById('rows'); rows.innerHTML = '';
+    for (const m of chats[open] ?? []) {
+      const r = document.createElement('div'); r.setAttribute('role', 'row'); r.className = m.out ? 'out' : 'in';
+      r.innerHTML = '<div data-id="' + m.id + '"><div data-testid="msg-container"><span data-icon="tail-' + (m.out ? 'out' : 'in') + '"></span><div data-pre-plain-text=""><span class="selectable-text"></span></div></div></div>';
+      r.querySelector('[data-pre-plain-text]').setAttribute('data-pre-plain-text', '[' + m.at + '] ' + (m.out ? 'Admin' : open) + ': ');
+      r.querySelector('.selectable-text').textContent = m.text; rows.append(r);
+    }
+  }
+  const stamp = () => { const d = new Date(); const p = (x) => String(x).padStart(2, '0'); return p(d.getHours()) + ':' + p(d.getMinutes()) + ', ' + p(d.getDate()) + '/' + p(d.getMonth() + 1) + '/' + d.getFullYear(); };
+  const add = (who, text, out) => { (chats[who] ??= []).push({ id: 'M' + (++n) + Date.now().toString(16).toUpperCase(), text, out, at: stamp() }); if (who === open) draw(); };
+  window.incoming = (who, text) => add(who, text, false);
+  window.outgoing = (who, text) => add(who, text, true);
+  window.openChat = (who) => { open = who; draw(); };
+  window.clearBox = () => { box.textContent = ''; box.dispatchEvent(new Event('input')); };
+  box.addEventListener('input', () => {
+    slot.innerHTML = box.textContent.trim() ? '<button type="button" aria-label="Kirim">Kirim</button>' : '';
+    slot.firstChild?.addEventListener('click', () => { const text = box.innerText.trim(); window.sent.push({ who: open, text }); add(open, text, true); clearBox(); });
+  });
+  outgoing('+62 800-0000-0001', 'Halo, ini chat pengujian.'); incoming('+62 800-0000-0001', 'Pesan lama yang belum dijawab?');
+  outgoing('+62 800-0000-0002', 'Halo, kontak uji kedua.');
+  openChat('+62 800-0000-0001');
+</script>

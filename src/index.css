@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Every text/background pair below is at least 4.5:1, control borders (--input) at least 3:1. */
+:root {
+  color-scheme: light;
+  --background: 210 25% 98%;
+  --foreground: 217 33% 14%;
+  --card: 0 0% 100%;
+  --muted: 210 22% 94%;
+  --muted-foreground: 215 17% 36%;
+  --primary: 200 85% 29%;
+  --primary-foreground: 0 0% 100%;
+  --destructive: 0 70% 42%;
+  --destructive-foreground: 0 0% 100%;
+  --success: 162 80% 22%;
+  --warning: 28 90% 29%;
+  --info: 210 75% 36%;
+  --border: 214 20% 87%;
+  --input: 215 14% 54%;
+}
+.dark {
+  color-scheme: dark;
+  --background: 218 20% 9%;
+  --foreground: 210 22% 94%;
+  --card: 218 18% 12%;
+  --muted: 218 15% 18%;
+  --muted-foreground: 214 14% 70%;
+  --primary: 196 72% 62%;
+  --primary-foreground: 210 50% 9%;
+  --destructive: 2 85% 73%;
+  --destructive-foreground: 0 50% 10%;
+  --success: 156 52% 60%;
+  --warning: 38 88% 64%;
+  --info: 206 82% 72%;
+  --border: 217 13% 25%;
+  --input: 216 11% 47%;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-sm text-foreground antialiased;
+    font-family: Inter, 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+  :focus-visible {
+    outline: 2px solid hsl(var(--primary));
+    outline-offset: 2px;
+  }
+  /* A page without a class of its own must never scroll sideways because of a long URL or word. */
+  p, li, dd, h1, h2, h3 {
+    overflow-wrap: break-word;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

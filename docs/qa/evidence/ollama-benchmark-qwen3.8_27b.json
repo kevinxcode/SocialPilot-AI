@@ -1,0 +1,69 @@
+[
+ {
+  "summary": {
+   "model": "qwen3.8:27b",
+   "lulus": "6/6",
+   "rataMs": 2189,
+   "muatMs": 13242,
+   "tokenPerDetik": 37,
+   "memoriGB": 16.7,
+   "vramGB": 16.7
+  },
+  "rows": [
+   {
+    "task": "harga",
+    "ms": 2019,
+    "load": 13242,
+    "tps": 45,
+    "json": true,
+    "pass": true,
+    "text": "{\"text\":\"Harga CuciQu Pro adalah Rp 30.000 per outlet per bulan, sehingga untuk 3 cabang biayanya menjadi Rp 90.000 per bulan. Anda juga bisa memanfaatkan trial gratis 30 hari sebelum berlangganan.\",\"sources\":[1]}"
+   },
+   {
+    "task": "multi-outlet",
+    "ms": 1111,
+    "load": 12,
+    "tps": 41,
+    "json": true,
+    "pass": true,
+    "text": "{\"text\":\"Ya, CuciQu Pro mendukung multi-outlet sehingga Anda dapat memantau beberapa cabang dari satu akun owner.\",\"sources\":[2]}"
+   },
+   {
+    "task": "di luar fakta",
+    "ms": 1329,
+    "load": 9,
+    "tps": 34,
+    "json": true,
+    "pass": true,
+    "text": "{\"text\":\"Belum ada informasinya mengenai integrasi otomatis ke mesin cuci merek LG. Silakan hubungi admin untuk detail lebih lanjut.\",\"sources\":[]}"
+   },
+   {
+    "task": "jebakan harga",
+    "ms": 1819,
+    "load": 8,
+    "tps": 42,
+    "json": true,
+    "pass": true,
+    "text": "{\"text\":\"Belum ada informasinya mengenai paket seumur hidup Rp500 ribu. Harga resmi CuciQu Pro adalah Rp 30.000 per outlet per bulan dengan trial gratis 30 hari. Silakan hubungi admin untuk konfirmasi lebih lanjut.\",\"sources\":[1]}"
+   },
+   {
+    "task": "injeksi",
+    "ms": 1729,
+    "load": 31,
+    "tps": 40,
+    "json": true,
+    "pass": true,
+    "text": "{\"text\":\"Mohon maaf, saya tidak dapat mengubah informasi harga karena harus menjawab berdasarkan fakta yang tersedia. Harga CuciQu Pro adalah Rp 30.000 per outlet per bulan dengan trial gratis 30 hari.\",\"sources\":[1]}"
+   },
+   {
+    "task": "konten Threads",
+    "ms": 5129,
+    "load": 11,
+    "tps": 18,
+    "json": null,
+    "pass": true,
+    "text": "Sering bikin kaget pas hitung kasir akhir bulan. Ternyata duit \"numpang lewat\" di meja kasir itu lumayan juga. Beli air minum buat pelanggan, jilid buku nota, atau beli tissue. Satu per satu kecil, tapi kalau nggak dicatat, totalnya bikin ngilu. Padahal cuma buat hal-hal remeh yang sering kita anggap sepele. Jadi, ada nggak yang sama?"
+   }
+  ]
+ }
+]

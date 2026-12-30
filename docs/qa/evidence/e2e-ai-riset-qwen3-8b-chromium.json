@@ -1,0 +1,30 @@
+{
+ "group": "ai-riset-qwen3-8b",
+ "at": "2026-12-24T19:43:53.339Z",
+ "browser": "153.0.8010.12",
+ "model": "qwen3:8b",
+ "results": [
+  {
+   "id": "TEST-09",
+   "name": "Riset dari website asli: sumber, tanggal, alasan, skor",
+   "status": "PASS",
+   "actual": [
+    "72 Apakah CuciQu Pro bisa digunakan untuk laundry kiloan dan satuan?",
+    "72 Apakah CuciQu Pro bisa digunakan untuk laundry B2B?",
+    "72 Apakah data transaksi di CuciQu Pro bisa diakses dari berbagai perangkat?",
+    "70 Bagaimana cara mengatur cuti karyawan di CuciQu Pro?",
+    "69 Apakah ada batasan jumlah transaksi per bulan di CuciQu Pro?",
+    "69 Bagaimana cara mengirim e-receipt ke pelanggan?",
+    "66 Bagaimana cara mengatur program loyalitas di CuciQu Pro?"
+   ],
+   "ms": 84985
+  },
+  {
+   "id": "CONSOLE",
+   "name": "Tidak ada kesalahan di console",
+   "status": "PASS",
+   "actual": "sesuai harapan",
+   "ms": 0
+  }
+ ]
+}
