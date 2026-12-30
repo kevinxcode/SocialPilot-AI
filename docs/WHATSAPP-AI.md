@@ -27,7 +27,7 @@ Jika materi tidak menjawab pertanyaan, Autopilot mengatakannya dengan jujur dan 
 
 ## Kapan AI menyerahkan ke admin
 
-Keluhan, pembayaran, transfer, pembatalan, data sensitif, usaha mengubah instruksi AI, harga yang berbeda antarsumber, dan jawaban yang tidak didukung materi. AI juga tidak menghitung total dan tidak mengirim tautan. Semua kata "bayar" dianggap urusan transaksi, jadi pertanyaan seperti "bisa bayar pakai QRIS?" ikut diserahkan.
+Keluhan, pembayaran, transfer, pembatalan, data sensitif, usaha mengubah instruksi AI, harga yang berbeda antarsumber, dan jawaban yang tidak didukung materi. AI juga tidak menghitung total dan tidak menulis tautan sendiri. Semua kata "bayar" dianggap urusan transaksi, jadi pertanyaan seperti "bisa bayar pakai QRIS?" ikut diserahkan.
 
 ## Data pelanggan
 

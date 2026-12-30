@@ -102,7 +102,7 @@ try {
   ], 'socialpilot-wa-local');
 
   const { settings } = await app.storage('settings');
-  await app.setStorage({ settings: { ...settings, language: 'en', routerMode: 'offline', providers: { ...settings.providers, ollama: { ...settings.providers.ollama, enabled: true, baseUrl: fake.url, model: 'uji:1b' } }, theme: process.env.THEME ?? 'light', homeProjectId: brandId, activeBrandId: brandId, whatsapp: { accountId: 'Demo line', answerPending: false, maxReplies: 15, maxMinutes: 60 }, autopilot: { ...settings.autopilot, language: 'en' } } });
+  await app.setStorage({ settings: { ...settings, language: 'en', routerMode: 'offline', providers: { ...settings.providers, ollama: { ...settings.providers.ollama, enabled: true, baseUrl: fake.url, model: 'uji:1b' } }, theme: process.env.THEME ?? 'dark', homeProjectId: brandId, activeBrandId: brandId, whatsapp: { accountId: 'Demo line', answerPending: false, maxReplies: 15, maxMinutes: 60 }, autopilot: { ...settings.autopilot, language: 'en' } } });
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.reload();
   await page.waitForTimeout(1500);
