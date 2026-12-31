@@ -159,3 +159,7 @@ scripts/             provider check, WhatsApp server, QA report
 - [Testing record of version 0.1](docs/TESTING.md)
 - [Limitations](docs/LIMITATIONS.md)
 - [Design spec](docs/superpowers/specs/2026-11-09-socialpilot-ai-design.md) · [Original prompt](docs/original-prompt.md)
+
+## License
+
+[MIT](LICENSE)
