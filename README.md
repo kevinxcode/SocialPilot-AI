@@ -8,9 +8,21 @@ A Chrome extension (Manifest V3) that writes marketing posts with AI and publish
 
 ![Dashboard with Autopilot status, items that need attention, agent activity and WhatsApp numbers](docs/screenshots/dashboard.png)
 
+## At a glance
+
+| Overview | Market research |
+|---|---|
+| ![AI models on one side, Threads and Facebook on the other, with the AI Content Studio](docs/linkedin/cover.png) | ![Scored topics, trends, competitors and performance](docs/linkedin/research.png) |
+
+| Plan and follow up | Threads results |
+|---|---|
+| ![Content calendar and WhatsApp leads by stage](docs/linkedin/marketing.png) | ![Threads interactions up 1,166% and views up 240% in 90 days](docs/linkedin/growth.png) |
+
+The results chart shows the author's own Threads account from October 3 to December 31, 2026, compared with the 90 days before. It covers all activity on the account, not only posts made with this app.
+
 ## Features
 
-The screenshots show a made-up business with sample data.
+The screenshots below show a made-up business with sample data.
 
 ### Content
 
